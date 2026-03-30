@@ -1,0 +1,45 @@
+# Windows system files
+NTUSER.DAT
+NTUSER.DAT*
+ntuser.dat*
+ntuser.ini
+*.blf
+*.regtrans-ms
+
+# Windows directories
+AppData/
+Application Data
+Local Settings
+Cookies
+NetHood
+PrintHood
+Recent
+SendTo
+Templates
+시작\ 메뉴/
+
+# System/app directories
+.cache/
+.local/
+.ms-ad/
+IntelGraphicsProfiles/
+OneDrive/
+
+# User data directories
+Contacts/
+Favorites/
+Links/
+Music/
+Videos/
+Saved\ Games/
+Searches/
+
+# Claude config (may contain tokens)
+.claude.json
+.claude/
+
+# Downloads (typically not project files)
+Downloads/
+
+# Documents (optional - remove this line if you want to include)
+Documents/
